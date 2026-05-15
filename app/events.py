@@ -1,0 +1,27 @@
+FILE_UPLOAD_REQUESTED = "file_upload_requested"
+FILE_UPLOAD_STARTED = "file_upload_started"
+FILE_UPLOADED = "file_uploaded"
+FILE_UPLOAD_REJECTED = "file_upload_rejected"
+
+MINIO_BUCKET_CREATED = "minio_bucket_created"
+MINIO_OBJECT_PUT_STARTED = "minio_object_put_started"
+MINIO_OBJECT_PUT_COMPLETED = "minio_object_put_completed"
+MINIO_OBJECT_GET_STARTED = "minio_object_get_started"
+MINIO_OBJECT_GET_CLOSED = "minio_object_get_closed"
+MINIO_OBJECT_DELETED = "minio_object_deleted"
+
+IMPORT_JOB_CREATED = "import_job_created"
+IMPORT_JOB_QUEUED = "import_job_queued"
+IMPORT_JOB_PROCESSING_STARTED = "import_job_processing_started"
+IMPORT_JOB_COMPLETED = "import_job_completed"
+IMPORT_JOB_FAILED = "import_job_failed"
+IMPORT_JOB_REJECTED = "import_job_rejected"
+
+CELERY_JOB_ENQUEUED = "celery_job_enqueued"
+BACKGROUND_TASK_ENQUEUED = "background_task_enqueued"
+BACKGROUND_TASK_ACCEPTED = "background_task_accepted"
+WORKER_JOB_ACCEPTED = "worker_job_accepted"
+WORKER_JOB_FINISHED = "worker_job_finished"
+WORKER_JOB_ERROR = "worker_job_error"
+
+CHUNK_PROCESSED = "chunk_processed"
