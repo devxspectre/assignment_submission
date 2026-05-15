@@ -152,17 +152,7 @@ Use SQLAlchemy parameters / bound values.
 
 This project uses SQLAlchemy insert statements and bound parameters instead of manually concatenating CSV values into SQL.
 
-### Type Confusion and Constraint Bypass
 
-CSV files store everything as text. If the system trusts raw CSV values, fields like booleans, dates, floats, and enums can be misread or coerced incorrectly.
-
-Examples:
-
-- `yes`, `active`, `1`, and `true` need clear boolean handling.
-- `2026-03-21` should be accepted, but `21/03/26` should not be silently guessed.
-- `user_type=99` should not be inserted if only `1, 2, 3, 7` are valid.
-
-The mitigation is explicit parsing and validation. Do not rely on accidental database casts or loose application coercion.
 
 ###  Denial of Service Through Large or Bad Files
 
